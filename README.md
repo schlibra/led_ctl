@@ -1,3 +1,5 @@
+> **语言**: [中文](README.md) | [English](README.EN.md)
+
 # Led控制
 ## 介绍
 通过简单的命令对linux的LED进行控制，包括开灯和关灯。脚本通过Python实现
